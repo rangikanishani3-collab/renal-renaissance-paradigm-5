@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paradigm 5 — RenalRenaissance DNA Origami Nanobot Technology</title>
+  <style>
+    :root {
+      --bg: #050d1a;
+      --surface: #0c1b30;
+      --surface-2: #11243f;
+      --text: #eef6ff;
+      --muted: #a6bdd6;
+      --accent: #22d3ee;
+      --accent-2: #34d399;
+      --warn: #fbbf24;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #0f2544 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5, 13, 26, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-slot {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface-2);
+      border: 1px dashed rgba(34, 211, 238, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      color: var(--accent);
+      text-align: center;
+      padding: 2px;
+    }
+    .logo-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .brand {
+      font-weight: 800;
+      font-size: 19px;
+      color: var(--accent);
+      letter-spacing: 0.4px;
+      line-height: 1.15;
+    }
+    .brand small {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent-2);
+    }
+
+    nav { display: flex; gap: 14px; flex-wrap: wrap; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+    nav a.qa-link {
+      color: var(--warn);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      background: rgba(251, 191, 36, 0.1);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.14), rgba(52, 211, 153, 0.08));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 46px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+    }
+
+    .hero-text { max-width: 720px; }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: rgba(34, 211, 238, 0.16);
+      color: var(--accent);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      margin-bottom: 14px;
+    }
+
+    h1 { font-size: clamp(28px, 4.2vw, 46px); line-height: 1.18; margin-bottom: 14px; }
+    .hero p { color: var(--muted); font-size: 16px; }
+
+    .btn-3d, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border-radius: 16px;
+      border: none;
+      cursor: pointer;
+      font-size: 14.5px;
+      font-weight: 800;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-3d {
+      color: #03121e;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 12px 32px rgba(34, 211, 238, 0.3);
+    }
+    .btn-3d:hover { transform: translateY(-3px); box-shadow: 0 16px 38px rgba(34, 211, 238, 0.45); }
+
+    .btn-secondary {
+      color: var(--text);
+      background: var(--surface-2);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+    }
+    .btn-secondary:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+    .play-dot {
+      width: 26px; height: 26px; border-radius: 50%;
+      background: #03121e; color: var(--accent);
+      display: grid; place-items: center; font-size: 11px;
+    }
+
+    section { margin-bottom: 54px; }
+
+    .section-title {
+      font-size: 26px;
+      margin-bottom: 8px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-title span { color: var(--accent); }
+    .section-sub { color: var(--muted); font-size: 14.5px; margin-bottom: 22px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+    }
+    .card h3 { font-size: 19px; color: var(--accent); margin-bottom: 10px; margin-top: 22px; }
+    .card h3:first-child { margin-top: 0; }
+    .card p, .card li { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
+    .card ul { padding-left: 18px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+
+    .special-card {
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.14), rgba(34, 211, 238, 0.1));
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      border-radius: 24px;
+      padding: 32px;
+    }
+    .special-card h3 { color: var(--accent-2); font-size: 22px; margin-bottom: 12px; }
+
+    .social-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Judge Q&A Featured Section */
+    .qa-shell {
+      background: linear-gradient(145deg, rgba(251, 191, 36, 0.09), rgba(12, 27, 48, 0.96));
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+    }
+
+    .qa-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .qa-tab {
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .qa-tab:hover { color: var(--text); border-color: rgba(251, 191, 36, 0.55); }
+    .qa-tab.active {
+      background: rgba(251, 191, 36, 0.18);
+      color: var(--warn);
+      border-color: var(--warn);
+    }
+
+    .qa-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .qa-panel.active { display: block; }
+
+    .qa-q {
+      font-size: 18px;
+      color: var(--warn);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .qa-a {
+      color: var(--text);
+      font-size: 15.2px;
+      margin-bottom: 14px;
+    }
+    .qa-boundary {
+      background: rgba(34, 211, 238, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 0 12px 12px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .qa-boundary strong { color: var(--accent); }
+
+    .qa-all-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .qa-mini-card {
+      background: rgba(17, 36, 63, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .qa-mini-card h4 { color: var(--warn); font-size: 15px; margin-bottom: 8px; }
+    .qa-mini-card p { color: var(--muted); font-size: 13.8px; margin-bottom: 8px; }
+    .qa-mini-card .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-2);
+      background: rgba(52, 211, 153, 0.14);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .photo-slot {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface-2);
+      border: 1px dashed rgba(34, 211, 238, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      padding: 12px;
+    }
+    .photo-slot.team-banner {
+      aspect-ratio: 21 / 9;
+      margin-bottom: 24px;
+    }
+    .photo-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .team-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      text-align: center;
+    }
+    .avatar-slot {
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      overflow: hidden;
+      background: var(--surface-2);
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .avatar-slot img { width: 100%; height: 100%; object-fit: cover; }
+    .role-tag {
+      display: inline-block;
+      margin: 6px 0 10px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--accent);
+    }
+    .team-card p { font-size: 13.5px; color: var(--muted); margin-bottom: 6px; }
+
+    .ref-list { padding-left: 20px; color: var(--muted); font-size: 14px; }
+    .ref-list li { margin-bottom: 8px; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+
+    .modal-backdrop {
+      position: fixed; inset: 0;
+      background: rgba(2, 8, 16, 0.85);
+      backdrop-filter: blur(8px);
+      display: none; align-items: center; justify-content: center;
+      padding: 20px; z-index: 999;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%; max-width: 880px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px; overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    .modal-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 22px; border-bottom: 1px solid var(--border);
+    }
+    .close-btn {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 6px 14px; cursor: pointer;
+    }
+    .video-box { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+    .video-box iframe, .video-box video { width: 100%; height: 100%; border: 0; display: block; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <div class="brand-wrap">
+        <div class="logo-slot">
+          <!-- Replace with: <img src="images/team-logo.png" alt="Paradigm 5 Logo" /> -->
+          <span>LOGO</span>
+        </div>
+        <div class="brand">
+          Paradigm 5
+          <small>Therapy: RenalRenaissance</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#problem">Problem</a>
+        <a href="#treatments">Current Treatments</a>
+        <a href="#social-impact">Social Impact</a>
+        <a href="#uniqueness">Uniqueness</a>
+        <a href="#technology">Technology</a>
+        <a href="#judge-qa" class="qa-link">Judge Q&amp;A</a>
+        <a href="#team">Team</a>
+        <a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="badge">PARADIGM 5 • CONRAD CHALLENGE 2026–2027</span>
+        <h1>RenalRenaissance: Regenerating Damaged Kidney Tissue Without Transplants</h1>
+        <p>
+          A conceptual bio-nanotechnology solution by <strong>Team Paradigm 5</strong> using autonomous DNA Origami
+          nanobots to target and repair damaged Bowman’s capsule epithelial tissue through a single, non-surgical injection.
+        </p>
+      </div>
+      <button class="btn-3d" id="open3dBtn" type="button">
+        <span class="play-dot">▶</span>
+        <span>Watch 3D Animation</span>
+      </button>
+    </section>
+
+    <!-- 1. Problem -->
+    <section id="problem">
+      <h2 class="section-title"><span>01.</span> The Problem &amp; Current Reality</h2>
+      <p class="section-sub">Visual evidence illustrating the global burden and real-world impact of kidney disease.</p>
+      <div class="grid-3">
+        <div class="photo-slot">
+          <!-- Replace with: <img src="images/problem-1.jpg" alt="Kidney disease impact" /> -->
+          <span>Image Placeholder: images/problem-1.jpg</span>
+        </div>
+        <div class="photo-slot">
+          <!-- Replace with: <img src="images/problem-2.jpg" alt="Patient reality" /> -->
+          <span>Image Placeholder: images/problem-2.jpg</span>
+        </div>
+        <div class="photo-slot">
+          <!-- Replace with: <img src="images/problem-3.jpg" alt="Kidney disease statistics" /> -->
+          <span>Image Placeholder: images/problem-3.jpg</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Existing Treatments -->
+    <section id="treatments">
+      <h2 class="section-title"><span>02.</span> Existing Treatments &amp; Limitations</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="photo-slot">
+            <!-- Replace with: <img src="images/dialysis.jpg" alt="Dialysis machine" /> -->
+            <span>Image Placeholder: images/dialysis.jpg</span>
+          </div>
+          <h3>Dialysis</h3>
+          <p>
+            Dialysis is not a 100% curative treatment. It reroutes a patient’s artery and vein to an external machine that
+            artificially performs kidney filtration. Because these machines are large and limited in hospitals, dedicated
+            one-to-one access for every patient is not feasible. As an artificial process, it cannot restore natural kidney
+            function long-term.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="photo-slot">
+            <!-- Replace with: <img src="images/transplant.jpg" alt="Kidney transplant" /> -->
+            <span>Image Placeholder: images/transplant.jpg</span>
+          </div>
+          <h3>Kidney Transplantation</h3>
+          <p>
+            While kidney transplantation is more effective than dialysis, it faces severe practical challenges. Finding
+            compatible organ donors is extremely difficult—less than 5% of patients in need receive a transplant. In
+            addition, surgery affects both the donor and the recipient, and recipients must take lifelong
+            immunosuppressants that weaken the immune system.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Social Impact (With Video Support) -->
+    <section id="social-impact">
+      <h2 class="section-title"><span>03.</span> Social &amp; Economic Impact</h2>
+      <div class="card">
+        <div class="grid-2" style="margin-bottom: 18px;">
+          <div class="photo-slot">
+            <!-- Replace with: <img src="images/social-1.jpg" alt="Social impact 1" /> -->
+            <span>Image Placeholder: images/social-1.jpg</span>
+          </div>
+          <div class="photo-slot">
+            <!-- Replace with: <img src="images/social-2.jpg" alt="Social impact 2" /> -->
+            <span>Image Placeholder: images/social-2.jpg</span>
+          </div>
+        </div>
+        <p>
+          Without a fully curative treatment, chronic kidney disease places an immense burden on patients and their
+          families. Ongoing medical expenses cause severe financial strain, while chronic pain, loss of independence,
+          and uncertainty lead to significant psychological distress and reduced quality of life.
+        </p>
+
+        <div class="social-toolbar">
+          <p style="margin: 0; font-size: 13.5px; color: var(--accent-2);">
+            <strong>Social Impact Story Video:</strong> Add your YouTube ID or local MP4 in the modal script below.
+          </p>
+          <button class="btn-secondary" id="openSocialVideoBtn" type="button">
+            <span>🎬 Watch Social Impact Video</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Uniqueness -->
+    <section id="uniqueness">
+      <div class="special-card">
+        <span class="badge">WHY RENALRENAISSANCE IS UNIQUE</span>
+        <h3>A Non-Surgical, Single-Injection Alternative</h3>
+        <p>
+          Unlike dialysis or organ transplantation, <strong>RenalRenaissance requires no surgery</strong>. A single
+          injection delivers autonomous DNA Origami nanobots that either repair damaged kidney filtration tissue or
+          temporarily replace its function—eliminating surgical pain and donor shortages. Our conceptual model aims to
+          offer a safer, more scalable path forward, and our team is actively working to address engineering and
+          biological validation challenges.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. Technology -->
+    <section id="technology">
+      <h2 class="section-title"><span>05.</span> Technology — RenalRenaissance Mechanism</h2>
+      <p class="section-sub">
+        Click <strong>Watch 3D Animation</strong> at the top of the page to view the full biological process in 3D.
+      </p>
+
+      <article class="card">
+        <h3>Injection, DNA Nanobot Design &amp; Low Immune Rejection</h3>
+        <p>
+          Our technology is intended to be delivered as an injection—specifically injected into a major artery that can
+          be easily accessed, such as in the arm. To restore a single kidney to its normal state, millions of nanobots
+          are required. The outer structure of each nanobot is primarily formed from DNA, where the presence of
+          nitrogenous bases such as Adenine (A), Thymine (T), Guanine (G), and Cytosine (C) provides the easiest way
+          to determine and build the shape we want. Because these four DNA bases are naturally present in the body
+          and shared by everyone, the percentage of rejection by the immune system is very low when introduced into
+          blood or the body. Therefore, unlike kidney transplantation, there is no severe immune opposition for that
+          reason—in reality, genes are determined by the sequence of DNA in the body, whereas we arrange the A, T, G,
+          and C sequence according to the operation of our nanobot. Even though we attach various sensors to the
+          nanobots—which could potentially cause immune reactions in some situations—we design those sensing elements
+          from DNA segments as part of the nanobot itself. Thus, we build sensors to detect concentration as well as
+          sensors to give the nanobots vision and indicate their shape; because all of these are constructed through
+          the A, T, G, and C mechanism mentioned above, we can demonstrate that the risk of immune responses remains
+          very low.
+        </p>
+
+        <h3>Bowman’s Capsule Epithelial Shape &amp; Fluid Stability</h3>
+        <p>
+          Primarily, we design the nanobot in the shape of an epithelial cell of Bowman’s capsule. What do we mainly
+          expect from this? It reduces obstacles to the filtration process. If a nanobot became large and took another
+          shape, the capsular volume could change, which does not happen here. In addition, this shape allows the
+          nanobot to remain stable in the middle of fluid flow.
+        </p>
+
+        <h3>Systemic Circulation, KIM-1 / NGAL Biomarkers &amp; Induced-Fit Sensing</h3>
+        <p>
+          Millions of nanobots designed this way are added directly into the blood. Through the bloodstream, these
+          nanobots travel throughout the entire body—including the brain, heart, and lungs—yet they act like hormones
+          only at the relevant site. In damaged kidneys, biomarker proteins such as KIM-1 and NGAL are secreted. To
+          detect this protein, we plan to build a small DNA-based sensor-like part on the surface of the nanobot.
+          Considering this primarily under the induced-fit mechanism, we create a lock-like active site inside the
+          relevant part of the nanobot matching the shape of the KIM-1 protein. Through binding of this protein—like a
+          substrate to that active site—we establish the steps required for the nanobot’s operation at that exact site.
+          Because this sensor is also constructed from the nanobot’s earlier Adenine, Thymine, and Guanine bases, it
+          can be shown not to trigger an immune response.
+        </p>
+
+        <h3>Glomerular Filtration, Concentration Gradients &amp; Selective Binding</h3>
+        <p>
+          As millions of these nanobots flow through the entire body, they also travel to the nephrons—specifically into
+          the glomerulus, the network of blood capillaries. Through the tiny pores of the glomerulus, the nanobots can
+          filter into the capsular space of Bowman’s capsule. As they filter, damaged epithelial cells in Bowman’s
+          capsule release KIM-1 protein at high concentration, which then associates with the nanobots’ sensor region.
+          While nanobots move freely in the bloodstream, not every epithelial cell in the capsule is damaged; damage
+          often occurs patch by patch. To distinguish healthy epithelial cells from diseased ones, the same
+          concentration gradient is used: as nanobots travel, the amount of protein binding gradually decreases away
+          from the site and peaks at one specific location. Using this concept, the nanobots can identify the pattern
+          of diseased and healthy epithelial cells and bind to that pattern. On the nanobots, we construct DNA
+          components such as DNA aptamer probes and structural clamping arms; at the high-concentration site, these
+          hook-like DNA structures enable binding to the epithelium. Once one nanobot binds, other nanobots connect
+          to it through biological alignment via DNA linkages—for example, phosphodiester-like bonds.
+        </p>
+
+        <h3>Preventing Over-Binding Across Nephrons</h3>
+        <p>
+          In this process, millions of nanobots bind, and since we add millions more into the body, excess nanobots
+          could also travel to the same site. To prevent additional nanobots from binding there, we account for
+          concentration principles and give the nanobots awareness of shape: if a nanobot matching that epithelial
+          site’s shape is already bound there, incoming nanobots continue flowing along the bloodstream despite the
+          concentration, moving on to bind to the epithelium of other damaged nephrons in the body.
+        </p>
+
+        <h3>Filtration Pore Sizing &amp; Zero-Energy Conservation</h3>
+        <p>
+          Once bound, how does filtration occur? We engineer small pores in the nanobots. In Bowman’s membrane,
+          filtration is driven by blood pressure as the afferent arteriole widens and the efferent arteriole narrows.
+          Considering the relative size and diameter of filtered molecules such as water, minerals, and ions, we create
+          pores slightly larger than those molecules (on the order of a 0.1-scale margin), while keeping pores smaller
+          than large components that must not be filtered—such as platelets and plasma proteins. Regarding energy
+          conservation, these nanobots require no energy at all: they flow via physical mechanisms such as
+          concentration dynamics and the induced-fit mechanism, with no ATP expenditure and no need for a main power
+          supply.
+        </p>
+
+        <h3>Single-Dose Excess, Nuclease Self-Digestion (~48h) &amp; Structural Reinforcement</h3>
+        <p>
+          Because it is difficult to determine the exact damaged epithelial area in advance, we deliver billions of
+          nanobots in a single injection. Since excess nanobots could pose a risk if they remain in the body, they
+          must be cleared. Because the nanobots are made of DNA, a small DNA-built box/cage in their binding hooks
+          holds DNA-digesting nuclease enzymes. Once a nanobot binds to the epithelium, that compartment cannot open;
+          however, if a nanobot does not bind within a set time window of roughly 48 hours, the DNA nuclease enzyme
+          compartment opens, causing self-digestion so the fragments are cleared out of the body through the blood.
+          Over long periods inside the body, DNA can break, so we reinforce it: chemical cross-linkers hold DNA
+          strands or DNA origami parts tightly to one another or to molecular surfaces via covalent bonds (addressing
+          psoralen-related breakdown risks); click chemistry forms covalent bonds between modified DNA strands;
+          EDC/NHS coupling links carboxyl and amine groups with stable bonds; glutaraldehyde/maleimide linkers handle
+          amine and thiol bonding; DNA ligase repairs nicks/breaks in DNA strands to form phosphodiester bonds and
+          strengthen the DNA backbone; surface immobilization retains the structure; and biotin–streptavidin
+          anchoring links biotin-modified DNA with streptavidin to form strong non-covalent/covalent-like stability
+          that prevents breakdown of phosphodiester linkages over time.
+        </p>
+
+        <h3>Current Scope &amp; Future Expansion</h3>
+        <p>
+          For this competition, we have primarily designed this system to solve problems arising when the epithelial
+          cell layer of Bowman’s capsule is damaged. However, kidney-transplant-level challenges can also arise in
+          processes beyond ultrafiltration—such as selective reabsorption and secretion—which the current nanobot does
+          not yet solve. Going forward, we plan to develop this project further to cover selective reabsorption and
+          secretion as well, moving toward comprehensive treatment of the underlying causes of kidney disease.
+        </p>
+      </article>
+    </section>
+
+    <!-- 5B. Judge Q&A & Risk Defense Tab -->
+    <section id="judge-qa">
+      <h2 class="section-title"><span>Q&amp;A.</span> Judge Stress-Test &amp; Technical Defense Tab</h2>
+      <p class="section-sub">
+        Core objections judges can raise during Conrad Challenge review—paired with our current conceptual defense and honest scientific boundaries.
+      </p>
+
+      <div class="qa-shell">
+        <div class="qa-tabs" role="tablist" aria-label="Judge Questions">
+          <button class="qa-tab active" type="button" data-qa="q1">1. Vessel Blockage</button>
+          <button class="qa-tab" type="button" data-qa="q2">2. Over-Binding</button>
+          <button class="qa-tab" type="button" data-qa="q3">3. 48h Nuclease Release</button>
+          <button class="qa-tab" type="button" data-qa="q4">4. DNA Degradation</button>
+          <button class="qa-tab" type="button" data-qa="q5">5. Immune Response</button>
+          <button class="qa-tab" type="button" data-qa="q6">6. Filtration Pores</button>
+          <button class="qa-tab" type="button" data-qa="q7">7. Energy / ATP</button>
+        </div>
+
+        <div class="qa-panel active" id="panel-q1">
+          <div class="qa-q">Q1. Can billions of nanobots clog blood vessels due to their size?</div>
+          <p class="qa-a">
+            Nanobots are engineered at nanoscale dimensions and delivered as a dilute liquid infusion (controlled syringe dosing) into a high-flow artery (such as in the arm) so they disperse rapidly. To reduce unwanted vessel-wall adhesion, we propose antifouling/stealth strategies such as PEG-modified surfaces and lipid-layer shielding.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> Lipid/PEG coatings can also trigger immune responses in some cases and do not guarantee 100% blockage prevention—aggregation and capillary flow must be verified in-vitro and pre-clinically.
+          </div>
+        </div>
+
+        <div class="qa-panel" id="panel-q2">
+          <div class="qa-q">Q2. How does a nanobot know another unit is already bound, and stop binding there?</div>
+          <p class="qa-a">
+            Because damaged epithelial cells can keep secreting KIM-1 even after initial binding, we do not rely on the gradient disappearing. Instead, we frame mitigation around dose titration, steric/physical occupancy limits, and blood-flow shear forces so excess unbound units do not stably lock on and move toward clearance.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> A 100% shape-aware "stop" mechanism is not proven; safe dosing to avoid over-accumulation requires in-silico, in-vitro, and pre-clinical validation.
+          </div>
+        </div>
+
+        <div class="qa-panel" id="panel-q3">
+          <div class="qa-q">Q3. How do nuclease enzymes exit within ~48 hours without an internal clock?</div>
+          <p class="qa-a">
+            Nanobots do not have a biological stopwatch. In our concept, nuclease cargo is compartmentalized in arm-associated DNA cages/latches that resist opening when anchored, while unbound units are modeled around a labile A–T-rich (2 hydrogen bonds vs. G–C’s 3) lid/latch with lipid-layer protection so premature self-digestion is slowed.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> In-vivo A–T melting behaves as a statistical kinetic window rather than a sharp 48-hour alarm, and preventing enzymes from cleaving their own cage early remains a core engineering challenge.
+          </div>
+        </div>
+
+        <div class="qa-panel" id="panel-q4">
+          <div class="qa-q">Q4. Won’t the DNA strands break down over time inside the body?</div>
+          <p class="qa-a">
+            Yes—unmodified DNA degrades over time. Our structural reinforcement roadmap includes chemical cross-linkers (covalent bonding, mitigating psoralen-related breakdown), click chemistry, EDC/NHS coupling, glutaraldehyde/maleimide linkers, DNA ligase nick repair, surface immobilization, and biotin–streptavidin anchoring.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> Over-stabilization can delay clearance, so reinforcement must be balanced against safe fragment excretion.
+          </div>
+        </div>
+
+        <div class="qa-panel" id="panel-q5">
+          <div class="qa-q">Q5. How do you minimize immune reactions to foreign constructs?</div>
+          <p class="qa-a">
+            Using natural A, T, G, and C DNA bases, Bowman’s-capsule-inspired geometry, and DNA-based sensing elements aims to lower immunogenicity compared with whole-organ transplants.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> Zero immunogenicity cannot be claimed without testing; repeat dosing, coatings, and nucleic-acid motifs can still trigger complement or antibody responses.
+          </div>
+        </div>
+
+        <div class="qa-panel" id="panel-q6">
+          <div class="qa-q">Q6. How are substances filtered through the nanobot pores without clogging?</div>
+          <p class="qa-a">
+            Central pores are conceptually sized slightly above small filtered solutes (water, ions, glucose) yet smaller than retained large components (platelets, plasma proteins), paired with a protective lipid-layer concept around the pore region to reduce clogging risk.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> Exact pore mechanics, selectivity, and fouling resistance require microfluidic and pre-clinical verification.
+          </div>
+        </div>
+
+        <div class="qa-panel" id="panel-q7">
+          <div class="qa-q">Q7. Do the nanobots require energy (ATP) to operate?</div>
+          <p class="qa-a">
+            No internal battery or ATP motor is proposed for transport, induced-fit biomarker sensing, pressure-driven filtration (afferent-to-efferent arteriole gradient), or passive breakdown/clearance of fragments via healthy nephrons into urine.
+          </p>
+          <div class="qa-boundary">
+            <strong>Honest Boundary:</strong> Passive transport does not replace the host cells’ own metabolic energy and nutrients needed for real tissue repair.
+          </div>
+        </div>
+
+        <!-- Quick Scan Matrix (All 7 at once for judges) -->
+        <div class="qa-all-grid" aria-label="Quick summary of all 7 judge questions">
+          <div class="qa-mini-card">
+            <h4>1. Vessel Clogging</h4>
+            <p>Dilute arterial infusion + stealth/PEG/lipid shielding; watch for coating-induced immunity.</p>
+            <span class="tag">Fluid &amp; Coating Risk</span>
+          </div>
+          <div class="qa-mini-card">
+            <h4>2. Over-Binding</h4>
+            <p>Dose titration + steric occupancy + shear flow; no proven shape-aware stop logic.</p>
+            <span class="tag">Saturation Limit</span>
+          </div>
+          <div class="qa-mini-card">
+            <h4>3. ~48h Nuclease Release</h4>
+            <p>Kinetic A–T latch + lipid buffer; statistical window, not a biological stopwatch.</p>
+            <span class="tag">Kinetic Fuse</span>
+          </div>
+          <div class="qa-mini-card">
+            <h4>4. DNA Stability</h4>
+            <p>Cross-linkers, click chemistry, EDC/NHS, ligase, biotin–streptavidin vs. clearance balance.</p>
+            <span class="tag">Reinforcement</span>
+          </div>
+          <div class="qa-mini-card">
+            <h4>5. Immune Response</h4>
+            <p>A/T/G/C &amp; biomimetic geometry lower risk; repeat-dose immunity remains unverified.</p>
+            <span class="tag">Immunogenicity</span>
+          </div>
+          <div class="qa-mini-card">
+            <h4>6. Pore Filtration</h4>
+            <p>Size-selective pores + lipid lining; needs microfluidic fouling &amp; selectivity proof.</p>
+            <span class="tag">Ultrafiltration</span>
+          </div>
+          <div class="qa-mini-card">
+            <h4>7. Zero ATP Claim</h4>
+            <p>Passive flow/pressure/clearance; host tissue still needs metabolic energy to regenerate.</p>
+            <span class="tag">Energetics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Team & Advisor -->
+    <section id="team">
+      <h2 class="section-title"><span>06.</span> Team Paradigm 5 &amp; Advisor</h2>
+
+      <div class="photo-slot team-banner">
+        <!-- Replace with: <img src="images/team-photo.jpg" alt="Team Paradigm 5 Group Photo" /> -->
+        <span>Team Photo Placeholder: images/team-photo.jpg</span>
+      </div>
+
+      <div class="grid-3">
+        <article class="team-card">
+          <div class="avatar-slot">
+            <!-- <img src="images/chamil.jpg" alt="H. Chamil Nawodya Samarajeewa" /> -->
+            <span>chamil.jpg</span>
+          </div>
+          <h3>H. Chamil Nawodya Samarajeewa</h3>
+          <span class="role-tag">Team Leader</span>
+          <p><strong>Age:</strong> 18 | <strong>Grade:</strong> 13 (Biology Stream)</p>
+          <p><strong>School:</strong> AM/D.S. Senanayake National School, Sri Lanka</p>
+          <p><strong>Contributions:</strong> Project concept ownership, R&amp;D, website development, and team leadership.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar-slot">
+            <!-- <img src="images/ivan.jpg" alt="Ivan Alokitha" /> -->
+            <span>ivan.jpg</span>
+          </div>
+          <h3>Ivan Alokitha</h3>
+          <span class="role-tag">3D Animation Lead</span>
+          <p><strong>Age:</strong> 18 | <strong>Grade:</strong> 13 (Mathematics Stream)</p>
+          <p><strong>School:</strong> AM/D.S. Senanayake National School, Sri Lanka</p>
+          <p><strong>Contributions:</strong> 3D animation production and technical visualization support.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar-slot">
+            <!-- <img src="images/nidev.jpg" alt="W. M. Nidev Wikasitha" /> -->
+            <span>nidev.jpg</span>
+          </div>
+          <h3>W. M. Nidev Wikasitha</h3>
+          <span class="role-tag">Content &amp; Video Editing</span>
+          <p><strong>Age:</strong> 18 | <strong>Grade:</strong> 13 (Mathematics Stream)</p>
+          <p><strong>School:</strong> AM/D.S. Senanayake National School, Sri Lanka</p>
+          <p><strong>Contributions:</strong> Website content integration, video editing, and technical explanation support.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar-slot">
+            <!-- <img src="images/umesh.jpg" alt="Umesh Chanuka" /> -->
+            <span>umesh.jpg</span>
+          </div>
+          <h3>Umesh Chanuka</h3>
+          <span class="role-tag">Quality Review &amp; Video Editing</span>
+          <p><strong>Age:</strong> 18 | <strong>Grade:</strong> 13 (Mathematics Stream)</p>
+          <p><strong>School:</strong> AM/D.S. Senanayake National School, Sri Lanka</p>
+          <p><strong>Contributions:</strong> Document review and proofreading, video editing, and technical support.</p>
+        </article>
+
+        <article class="team-card" style="border-color: rgba(52, 211, 153, 0.45);">
+          <div class="avatar-slot" style="border-color: var(--accent-2);">
+            <!-- <img src="images/nuwan-sir.jpg" alt="Nuwan Edirisinghe" /> -->
+            <span>nuwan-sir.jpg</span>
+          </div>
+          <h3>Nuwan Edirisinghe</h3>
+          <span class="role-tag" style="background: rgba(52, 211, 153, 0.16); color: var(--accent-2);">Team Advisor</span>
+          <p><strong>Age:</strong> 36 | <strong>Role:</strong> Physics Teacher</p>
+          <p><strong>Qualifications:</strong> B.Sc (Physical Science), M.Sc (Reading) — South Eastern University of Sri Lanka</p>
+          <p><strong>Contributions:</strong> Team supervision, mentorship, and academic guidance (Sri Lanka).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. References -->
+    <section id="references">
+      <h2 class="section-title"><span>07.</span> References</h2>
+      <div class="card">
+        <ol class="ref-list">
+          <li>Rothemund, P. W. K. (2006). <em>Folding DNA to create nanoscale shapes and patterns.</em> Nature, 440, 297–302.</li>
+          <li>Douglas, S. M., Bachelet, I., &amp; Church, G. M. (2012). <em>A logic-gated nanorobot for targeted transport of molecular payloads.</em> Science, 335(6070), 831–834.</li>
+          <li>Bonventre, J. V. (2009). <em>Kidney injury molecule-1 (KIM-1): a urinary biomarker and much more.</em> Nephrology Dialysis Transplantation, 24(11), 3265–3268.</li>
+          <li>Devarajan, P. (2008). <em>Neutrophil gelatinase-associated lipocalin (NGAL): A new marker of kidney disease.</em> Scandinavian Journal of Clinical and Laboratory Investigation, 68(sup241), 89–94.</li>
+          <li>World Health Organization (WHO) — Global data on Chronic Kidney Disease (CKD), Dialysis &amp; Transplantation access.</li>
+        </ol>
+      </div>
+    </section>
+
+    <footer>
+      © 2026–2027 Team Paradigm 5 • RenalRenaissance • AM/D.S. Senanayake National School, Sri Lanka
+    </footer>
+  </main>
+
+  <!-- Video Modal (Supports both 3D Animation & Social Impact Video) -->
+  <div class="modal-backdrop" id="videoModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">RenalRenaissance — 3D Mechanism Animation</h3>
+        <button class="close-btn" id="close3dBtn" type="button">✕ Close</button>
+      </div>
+      <div class="video-box" id="videoBox">
+        <iframe
+          id="ytFrame"
+          src=""
+          title="RenalRenaissance Video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const VIDEO_CONFIG = {
+      animation3d: {
+        title: "RenalRenaissance — 3D Mechanism Animation",
+        // Replace VIDEO_ID_HERE with your YouTube ID, or set localMp4: "videos/mechanism-3d.mp4"
+        youtubeEmbed: "https://www.youtube.com/embed/VIDEO_ID_HERE?autoplay=1&rel=0",
+        localMp4: ""
+      },
+      socialImpact: {
+        title: "RenalRenaissance — Social & Economic Impact Story",
+        // Replace SOCIAL_VIDEO_ID_HERE with your YouTube ID, or set localMp4: "videos/social-impact.mp4"
+        youtubeEmbed: "https://www.youtube.com/embed/SOCIAL_VIDEO_ID_HERE?autoplay=1&rel=0",
+        localMp4: ""
+      }
+    };
+
+    const open3dBtn = document.getElementById("open3dBtn");
+    const openSocialBtn = document.getElementById("openSocialVideoBtn");
+    const closeBtn = document.getElementById("close3dBtn");
+    const modal = document.getElementById("videoModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const videoBox = document.getElementById("videoBox");
+
+    function openVideoModal(key) {
+      const cfg = VIDEO_CONFIG[key];
+      modalTitle.textContent = cfg.title;
+
+      if (cfg.localMp4) {
+        videoBox.innerHTML = `<video src="${cfg.localMp4}" controls autoplay playsinline></video>`;
+      } else {
+        videoBox.innerHTML = `<iframe src="${cfg.youtubeEmbed}" title="${cfg.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      }
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function closeModal() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      videoBox.innerHTML = "";
+    }
+
+    open3dBtn.addEventListener("click", () => openVideoModal("animation3d"));
+    openSocialBtn.addEventListener("click", () => openVideoModal("socialImpact"));
+    closeBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+    // Judge Q&A Tabs
+    const qaTabs = document.querySelectorAll(".qa-tab");
+    const qaPanels = document.querySelectorAll(".qa-panel");
+
+    qaTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const target = tab.dataset.qa;
+        qaTabs.forEach((t) => t.classList.remove("active"));
+        qaPanels.forEach((p) => p.classList.remove("active"));
+        tab.classList.add("active");
+        document.getElementById(`panel-${target}`).classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
